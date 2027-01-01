@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: no framework, package manager or build command.
+# The files at the repository root are published as they are.
+[build]
+  publish = "."
+
+# There is no index.html, so serve the portfolio page at the site root.
+[[redirects]]
+  from = "/"
+  to = "/Extrogenius.html"
+  status = 200
